@@ -1,0 +1,24 @@
+[workspace]
+members = ["api"]
+
+[package]
+name = "blue-shells"
+description = "Middleware mod for vodka: control the race catch-up (rubberbanding) of AI opponents."
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.88"
+license = "GPL-3.0-or-later"
+publish = false
+
+[lib]
+name = "blue_shells"
+crate-type = ["cdylib"]
+
+[dependencies]
+larp-middleware-api = { path = "api" }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
