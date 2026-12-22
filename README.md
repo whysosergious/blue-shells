@@ -6,11 +6,11 @@ In races the game gives AI opponents a catch-up boost: a car far behind you gets
 
 It only acts during races. Outside races the game runs untouched.
 
-It works with a normal vodka. You also need the [vodka mod host](HOST_REPO_LINK), which is one DLL next to `vodka.exe`.
+It works with a normal vodka. You also need the [GTA6 port mod host](https://github.com/whysosergious/gta6-port-mod-host), which is one DLL next to `vodka.exe`.
 
 ## Install
 
-1. Get `xinput1_4.dll` from the [vodka mod host](HOST_REPO_LINK) and copy it next to `vodka.exe`. If there already is a file with that name, read the host's readme first.
+1. Get `xinput1_4.dll` from the [GTA6 port mod host](https://github.com/whysosergious/gta6-port-mod-host) and copy it next to `vodka.exe`. If there already is a file with that name, read the host's readme first.
 2. Next to `vodka.exe`, make a folder named `middleware`.
 3. Put `blue_shells.dll` in it:
    ```
