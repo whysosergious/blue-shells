@@ -1,30 +1,29 @@
 # Blue Shells: Rubberbanding
 
-A mod for vodka that takes the rubberbanding out of races.
+A mod for the GTA6 PC port (vodka, larp and their forks) that takes the rubberbanding out of races.
 
 In races the game gives AI opponents a catch-up boost: a car far behind you gets up to 1.65x pace, and a car ahead of you is slowed to about 0.5x. You can't build a lead, and you can't fall behind either. This mod lets you set how much of that the opponents keep. By default they keep none of it, and they all get a flat 1.30x pace so races stay competitive.
 
 It only acts during races. Outside races the game runs untouched.
 
-It works with a normal vodka. You also need the [GTA6 port mod host](https://github.com/whysosergious/gta6-port-mod-host), which is one DLL next to `vodka.exe`.
+You don't need a special build of the port. You do need the [GTA6 port mod host](https://github.com/whysosergious/gta6-port-mod-host), which is one DLL next to the port's executable (`vodka.exe` or `larp.exe`).
 
 ## Install
 
-1. Get `xinput1_4.dll` from the [GTA6 port mod host](https://github.com/whysosergious/gta6-port-mod-host) and copy it next to `vodka.exe`. If there already is a file with that name, read the host's readme first.
-2. Next to `vodka.exe`, make a folder named `middleware`.
-3. Put `blue_shells.dll` in it:
+1. Get `xinput1_4.dll` from the [GTA6 port mod host](https://github.com/whysosergious/gta6-port-mod-host) and copy it next to `vodka.exe` or `larp.exe`. If there already is a file with that name, read the host's readme first.
+2. Download the zip from [Releases](https://github.com/whysosergious/blue-shells/releases) and drop its `middleware` folder in the same place, next to `vodka.exe` or `larp.exe`. It should look like this:
    ```
-   <vodka folder>\
-     vodka.exe
+   <port folder>\
+     vodka.exe  (or larp.exe)
      xinput1_4.dll
      middleware\
        blue_shells.dll
    ```
-4. Start the game and press **F6** for the menu.
+3. Start the game and press **F6** for the menu.
 
 To uninstall, delete `blue_shells.dll`.
 
-> **Status:** the mod loads and its menu works through the mod host. A full race that way is still to be tried, so there is no ready-made download yet.
+> **Status:** the mod loads and its menu works through the mod host. A full race that way is still to be tried.
 
 Game version 1.0.2.1 only. On another version the host does not load mods, so nothing changes.
 
@@ -51,7 +50,7 @@ Blue Shells: Rubberbanding (race on)
 | Opponents' slow-down when ahead | How much of the game's slow-down opponents ahead of you keep. |
 | Logging | Writes a line every 10 s during races to `middleware\host.log`: the catch-up the game asked for, the pace given, and how fast the gaps change. |
 
-Keys: Up/Down pick a row, Left/Right change it (hold Shift or Ctrl for bigger steps), Enter toggles. Settings are saved in `mods-state.json` next to `vodka.exe`.
+Keys: Up/Down pick a row, Left/Right change it (hold Shift or Ctrl for bigger steps), Enter toggles. Settings are saved in `mods-state.json` next to the port's executable.
 
 ## How it works
 
