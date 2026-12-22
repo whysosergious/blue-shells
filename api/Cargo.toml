@@ -1,6 +1,6 @@
 [package]
 name = "larp-middleware-api"
-description = "Copy of vodka's crates/larp-middleware-api (the C ABI vodka gives middleware DLLs)."
+description = "The C interface between the mod host and mod DLLs."
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.88"

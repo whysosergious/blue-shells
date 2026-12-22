@@ -1,8 +1,8 @@
-//! The interface between vodka and middleware DLLs.
+//! The interface between the mod host and mod DLLs.
 //!
-//! vodka loads the DLLs in `<vodka.exe folder>\middleware\` (`LARP_MIDDLEWARE`)
-//! after its own hooks are placed and before the game's first instruction,
-//! and calls each one's export:
+//! The host loads the DLLs in `<vodka.exe folder>\middleware\` after vodka's
+//! own hooks are placed and before the game's first instruction, and calls
+//! each one's export:
 //!
 //! ```text
 //! #[no_mangle] extern "C" fn larp_middleware_init(api: *const Api) -> i32  // 0 = keep me
