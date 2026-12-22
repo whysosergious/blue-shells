@@ -24,6 +24,8 @@ It works with a normal vodka. You also need the [GTA6 port mod host](https://git
 
 To uninstall, delete `blue_shells.dll`.
 
+> **Status:** the mod itself has been tried in the game, but not yet together with the mod host, so there is no ready-made download.
+
 Game version 1.0.2.1 only. On another version the host does not load mods, so nothing changes.
 
 ## Menu (F6)
